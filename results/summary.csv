@@ -1,0 +1,7 @@
+policy,n,mean_score,win_rate,avg_guesses,avg_clues
+all_clues,19,842.1,0.474,1.63,5.0
+one_guess,19,2342.1,0.368,3.16,3.79
+qwen_base,19,1631.6,0.474,2.16,4.37
+qwen_grpo,19,1789.5,0.474,2.58,4.16
+threshold,19,842.1,0.474,1.63,5.0
+two_guesses,19,2973.7,0.421,3.89,3.11

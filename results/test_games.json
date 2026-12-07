@@ -1,0 +1,5503 @@
+[
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SOUTH-AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARIBBEAN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Hungary",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Tunisia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Brazil",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARACAS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ANGEL FALLS",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ulaanbaatar",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Gobi Desert",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Italy",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Luxembourg",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Serbia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SPAIN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Romania",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Turkey",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "TIBET",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Copenhagen",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Little Mermaid",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 8000,
+    "reward": 0.8,
+    "guesses": 2,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 8000
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "qwen_base",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Argentina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ecuador",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "qwen_base",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 5250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 8000,
+    "reward": 0.8,
+    "guesses": 2,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Pakistan",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 8000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARIBBEAN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Tunisia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Brazil",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Argentina",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARACAS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ulaanbaatar",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Gobi Desert",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Italy",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Luxembourg",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "CROCODILE",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Seychelles",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Maldives",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Bosnia and Herzegovina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Turkey",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "ETHIOPIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Turkey",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Pakistan",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "TIBET",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Copenhagen",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 8000,
+    "reward": 0.8,
+    "guesses": 2,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 8000
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "qwen_grpo",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "SOUTH_AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Argentina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "qwen_grpo",
+    "won": true,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SOUTH-AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARIBBEAN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Hungary",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Tunisia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARACAS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ANGEL FALLS",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ulaanbaatar",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Gobi Desert",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Luxembourg",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Serbia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SPAIN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "all_clues",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Romania",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Turkey",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "TIBET",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "INDIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Copenhagen",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Little Mermaid",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Egypt",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "all_clues",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Argentina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ecuador",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "all_clues",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "all_clues",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Norway",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "SOUTH_AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "CARIBBEAN",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "CARIBBEAN ISLANDS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "CZECH",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Hungary",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 5,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ROMANIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Egypt",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Italy",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1250
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Brazil",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "UNKNOWN",
+        "confidence": 0.0,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "MEXICO",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Tajikistan",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Ukraine",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "BRA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "UNKNOWN",
+        "confidence": 0.0,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 5,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Croatia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "CROCODILE",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "POLAND",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1250
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Seychelles",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "BRAZIL",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "SPAIN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "one_guess",
+    "won": true,
+    "score": 5500,
+    "reward": 0.55,
+    "guesses": 3,
+    "clues_seen": 3,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Bosnia and Herzegovina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Macedonia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ROMANIA",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 5500
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "one_guess",
+    "won": true,
+    "score": 5500,
+    "reward": 0.55,
+    "guesses": 3,
+    "clues_seen": 3,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "ETHIOPIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Bosnia and Herzegovina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "TURKEY",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 5500
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "one_guess",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "BULGARIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "BANGLADESH",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "IRELAND",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Finland",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "one_guess",
+    "won": true,
+    "score": 2250,
+    "reward": 0.225,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Tanzania",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Tunisia",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Egypt",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "one_guess",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "one_guess",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 5,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "USA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ARGENTINA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Ecuador",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Peru",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1250
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "one_guess",
+    "won": true,
+    "score": 7750,
+    "reward": 0.775,
+    "guesses": 2,
+    "clues_seen": 2,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 7750
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "one_guess",
+    "won": true,
+    "score": 5500,
+    "reward": 0.55,
+    "guesses": 3,
+    "clues_seen": 3,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 5500
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 8000,
+    "reward": 0.8,
+    "guesses": 2,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Pakistan",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 8000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 3,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "CARIBBEAN",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 8750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 7500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "CARIBBEAN ISLANDS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 4250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 1000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 6,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "CZECH",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "SLOVENIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 3500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Hungary",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 2500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 250
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 6,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "MOROCCO",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ROMANIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 3500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 1250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Italy",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 250
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Brazil",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Argentina",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "UNKNOWN",
+        "confidence": 0.0,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 5500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "MEXICO",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 4500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "SOUTH_AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Tajikistan",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Ukraine",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 5,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Italy",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "BRA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "IND",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "UNKNOWN",
+        "confidence": 0.0,
+        "correct": false,
+        "remaining": 3500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 1250
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 6,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Croatia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 2250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "CROCODILE",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 1250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "POLAND",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 250
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 6,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Seychelles",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Maldives",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 5750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 4500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "BRAZIL",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 3500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 1250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "SPAIN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 250
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 4500,
+    "reward": 0.45,
+    "guesses": 4,
+    "clues_seen": 3,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Bosnia and Herzegovina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Turkey",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Macedonia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 5500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ROMANIA",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 4500
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 5750,
+    "reward": 0.575,
+    "guesses": 4,
+    "clues_seen": 2,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "ETHIOPIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Bosnia and Herzegovina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Turkey",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 5750
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "India",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Pakistan",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "BULGARIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 5500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 3250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "BANGLADESH",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 4,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "IRELAND",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 5500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Finland",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 4500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 2250
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 8000,
+    "reward": 0.8,
+    "guesses": 2,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Nigeria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Egypt",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 8000
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 9000,
+    "reward": 0.9,
+    "guesses": 1,
+    "clues_seen": 1,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 9000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "two_guesses",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 6,
+    "clues_seen": 4,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "SOUTH_AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "USA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 6750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 5500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "ARGENTINA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 4500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "CHINA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 3500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 1250
+      },
+      {
+        "action": "guess",
+        "clue": 4,
+        "country": "Ecuador",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 250
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 6750,
+    "reward": 0.675,
+    "guesses": 3,
+    "clues_seen": 2,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "Germany",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "France",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "guess",
+        "clue": 2,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 6750
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "two_guesses",
+    "won": true,
+    "score": 5500,
+    "reward": 0.55,
+    "guesses": 3,
+    "clues_seen": 3,
+    "actions": [
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "NORWAY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 9000
+      },
+      {
+        "action": "guess",
+        "clue": 1,
+        "country": "FRANCE",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 8000
+      },
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 7750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 6500
+      },
+      {
+        "action": "guess",
+        "clue": 3,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 5500
+      }
+    ]
+  },
+  {
+    "id": "pakistan",
+    "country": "Pakistan",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "INDIA",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SOUTH-AFRICA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "dominican_republic",
+    "country": "Dominican Republic",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SANTIAGO DEL MAR",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARIBBEAN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "country": "Czechia",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Czech Republic",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Hungary",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "country": "Tunisia",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Tunisia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "venezuela",
+    "country": "Venezuela",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "CARACAS",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ANGEL FALLS",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "country": "Mongolia",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ulaanbaatar",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Gobi Desert",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "country": "Luxembourg",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Luxembourg",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "slovakia",
+    "country": "Slovakia",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Serbia",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "country": "Portugal",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "ITALY",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "SPAIN",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "romania",
+    "country": "Romania",
+    "policy": "threshold",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Bulgaria",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Romania",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "country": "Turkey",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Turkey",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "australia",
+    "country": "Australia",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Australia",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "bhutan",
+    "country": "Bhutan",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "TIBET",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "INDIA",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "country": "Denmark",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Copenhagen",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Little Mermaid",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "country": "Egypt",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Egypt",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "country": "France",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "France",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "country": "Chile",
+    "policy": "threshold",
+    "won": false,
+    "score": 0,
+    "reward": 0.0,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Argentina",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Ecuador",
+        "confidence": 0.3,
+        "correct": false,
+        "remaining": 1000
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "country": "Austria",
+    "policy": "threshold",
+    "won": true,
+    "score": 2000,
+    "reward": 0.2,
+    "guesses": 1,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Austria",
+        "confidence": 0.6,
+        "correct": true,
+        "remaining": 2000
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "country": "Sweden",
+    "policy": "threshold",
+    "won": true,
+    "score": 1000,
+    "reward": 0.1,
+    "guesses": 2,
+    "clues_seen": 5,
+    "actions": [
+      {
+        "action": "reveal",
+        "clue": 2,
+        "remaining": 9750
+      },
+      {
+        "action": "reveal",
+        "clue": 3,
+        "remaining": 8500
+      },
+      {
+        "action": "reveal",
+        "clue": 4,
+        "remaining": 6250
+      },
+      {
+        "action": "reveal",
+        "clue": 5,
+        "remaining": 3000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Norway",
+        "confidence": 0.6,
+        "correct": false,
+        "remaining": 2000
+      },
+      {
+        "action": "guess",
+        "clue": 5,
+        "country": "Sweden",
+        "confidence": 0.3,
+        "correct": true,
+        "remaining": 1000
+      }
+    ]
+  }
+]
