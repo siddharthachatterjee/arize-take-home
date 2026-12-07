@@ -1,4 +1,5 @@
 # Learning When to Ask: Originle + Qwen LoRA/GRPO + Phoenix
+[https://docs.google.com/presentation/d/1y2cdojk9WgPsGnPyp2MzcKlgxKRJ31mUJCSfy1xQSQQ/edit?usp=sharing](Presentation)
 
 Research question: Can fine-tuning a small language model improve *when* an agent guesses vs. buys more evidence, under explicit costs? Looking at tracing and examining results through Phoenix's platform.
 
